@@ -1,11 +1,11 @@
-### Welcome to the G_Rand wiki.
+# Welcome to the G_Rand wiki.
 
 
 Before explaining anything I want to talk about the philosophy of this project.
 I want to write something modern Graphic engine with everyone for everyone who want to make video games or any 3D interactive application with performances.
 Why a new engine ? because unreal give you much more than the render, Unity do not give you sources, irrlicht and godot don't have modern rendering techniques like PBR and other illumination techniques... And I don't want to list every engine in the world to say they are not that good.
 
-So here is the Idea, I bring the philosophy of Linux in a game engine which mean:
+### So here is the Idea, I bring the philosophy of Linux in a game engine which mean:
 * Anyone can pull request
 * I will accept every pull request as long as you explain how it make the engine better (don't need to write a giant report...)
 * You can fork, copy, extend as you wish
@@ -15,7 +15,7 @@ So here is the Idea, I bring the philosophy of Linux in a game engine which mean
 * There is a page about coding style, please follow those rules.
 
 
-For the direct engine Ideology
+### For the direct engine Ideology:
 * I want to have extremely simple Object
 * Any logic feature must be generic
 * Any library not directly linked to the Display API (like X11) of the OS must NOT be dynamically linked.
